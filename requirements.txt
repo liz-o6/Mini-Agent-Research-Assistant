@@ -1,0 +1,14 @@
+```txt
+openai==2.30.0
+numpy
+faiss-cpu==1.7.4
+
+langgraph
+langchain
+langchain-openai
+
+python-dotenv
+
+jupyter
+ipykernel
+```
